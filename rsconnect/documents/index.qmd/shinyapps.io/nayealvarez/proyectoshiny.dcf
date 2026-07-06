@@ -1,0 +1,14 @@
+name: proyectoshiny
+title: proyectoshiny
+username: nayealvarez
+account: nayealvarez
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17584044
+bundleId: 12225749
+url: https://nayealvarez.shinyapps.io/proyectoshiny/
+version: 1
+quarto_version: 1.9.36
+quarto_engines: knitr
+asMultiple: FALSE
+asStatic: FALSE
